@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efsane Berber Salonu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="berber-diregi-konum">
+        <div class="berber-diregi"></div>
+    </div>
+
+    <h1>Efsane Berber Salonu</h1>
+    <p>Sıra beklemeden, tarzına en uygun saatte randevunu hemen al!</p>
+
+    <hr>
+
+    <div id="hizmetler">
+        <h3>1. Hizmet Seçin 💈</h3>
+        <button data-hizmet="Saç Kesimi"><span class="icon">✂️</span> Saç Kesimi <br> <small>45 dk - 300 TL</small></button>
+        <button data-hizmet="Sakal Tıraşı"><span class="icon">🪒</span> Sakal Tıraşı <br> <small>20 dk - 150 TL</small></button>
+        <button data-hizmet="Saç + Sakal + Bakım"><span class="icon">🧼</span> Saç + Sakal + Bakım <br> <small>60 dk - 400 TL</small></button>
+    </div>
+
+    <h3>2. Randevu Zamanı 📅</h3>
+    <input type="date" id="tarih-secici">
+
+    <h3>3. Bilgileriniz 👤</h3>
+    <input type="text" id="musteri-isim" placeholder="Adınız Soyadınız">
+    <input type="tel" id="musteri-tel" placeholder="Telefon Numaranız">
+
+    <br><br>
+    <button id="onay-butonu">✨ Randevuyu Tamamla ✨</button>
+
+    <hr style="margin-top: 40px;">
+
+    <div id="berber-panel">
+        <h3>Berber Yönetim Paneli 🔒</h3>
+        
+        <div id="giris-formu">
+            <input type="text" id="kullanici-adi" placeholder="Kullanıcı Adı">
+            <input type="password" id="sifre" placeholder="Parola">
+            <button id="giris-butonu" style="width: 100%; margin-top: 10px;">Güvenli Giriş Yap 🚀</button>
+        </div>
+
+        <div id="gizli-liste" style="display: none; margin-top: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                <h4>Alınan Randevular 📋</h4>
+                <button id="cikis-butonu" style="background-color: #ff4444; color: white; border: none; padding: 6px 12px; font-size: 12px; border-radius: 20px; cursor: pointer;">Çıkış Yap</button>
+            </div>
+            <div id="randevu-listesi"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

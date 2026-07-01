@@ -1,0 +1,165 @@
+/* Genel Sayfa Ayarları - Kaydırma Kilitleri Tamamen Çözüldü */
+body {
+    background-color: #fdfbf7;
+    /* Görsel arka planı katman hatası vermemesi için doğrudan body içine entegre ettik */
+    background-image: linear-gradient(rgba(253, 251, 247, 0.94), rgba(253, 251, 247, 0.94)), url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=1000&auto=format&fit=crop');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: #1e1e1e;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    padding: 30px 20px;
+    max-width: 500px;
+    margin: 20px auto;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    border-radius: 20px;
+    overflow-y: auto; /* Sayfanın aşağı kaymasını sağlar */
+    min-height: 100vh;
+}
+
+/* Dönen Berber Direği Animasyonu */
+.berber-diregi-konum {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+.berber-diregi {
+    width: 35px;
+    height: 100px;
+    border: 4px solid #111;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    background: linear-gradient(
+        45deg,
+        #ff2a2a 25%, #ffffff 25%,
+        #ffffff 50%, #2a66ff 50%,
+        #2a66ff 75%, #ffffff 75%,
+        #ffffff 100%
+    );
+    background-size: 40px 40px;
+    animation: direkDonus 1s linear infinite;
+}
+@keyframes direkDonus {
+    from { background-position: 0 0; }
+    to { background-position: 0 40px; }
+}
+
+h1 {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 800;
+    color: #111;
+    margin: 5px 0;
+}
+
+p {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+h3 {
+    margin-top: 30px;
+    color: #222;
+    font-size: 16px;
+    border-bottom: 2px solid #eae5dc;
+    padding-bottom: 6px;
+}
+
+/* Hizmet Kartları Tasarımı ve Tıklama Alanı */
+#hizmetler {
+    display: flex;
+    flex-direction: column;
+}
+
+#hizmetler button {
+    background-color: #ffffff;
+    color: #333;
+    border: 2px solid #e0dcd5;
+    padding: 16px;
+    margin: 8px 0;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+/* Butonun içindeki her şeyin tıklamayı engellememesini sağlayan kritik kural */
+#hizmetler button * {
+    pointer-events: none;
+}
+
+#hizmetler button small {
+    color: #777;
+    font-weight: 400;
+    display: block;
+    margin-top: 4px;
+}
+
+.icon {
+    font-size: 18px;
+    margin-right: 8px;
+}
+
+#hizmetler button:hover {
+    border-color: #111;
+    transform: translateY(-1px);
+}
+
+/* Giriş Alanları */
+input {
+    background-color: #ffffff;
+    color: #333;
+    border: 2px solid #e0dcd5;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    display: block;
+    font-size: 15px;
+    transition: all 0.2s;
+}
+
+input:focus {
+    border-color: #111;
+    outline: none;
+}
+
+/* Tamamla Butonu */
+#onay-butonu {
+    background-color: #111;
+    color: #fff;
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Berber Paneli Çıktı Kutuları - Yazı Okunmama Sorunu Tamamen Çözüldü */
+#randevu-listesi div {
+    background-color: #ffffff !important;
+    color: #222222 !important;
+    border: 1px solid #eae5dc !important;
+    border-left: 6px solid #ffcc00 !important;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+#randevu-listesi div strong {
+    color: #000000 !important;
+}
+
+hr {
+    border: 0;
+    border-top: 2px dashed #eae5dc;
+    margin: 30px 0;
+}
